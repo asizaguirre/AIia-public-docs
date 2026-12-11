@@ -143,3 +143,22 @@ A plataforma está operacional. Podemos fazer uma sessão técnica ao vivo.
 *AlEx Grid v2.4 — Powered by [Alam Izaguirre](mailto:asizaguirre@gmail.com) (A.I.) · 2026*
 
 </div>
+
+---
+
+## Publicado de forma flexível, do seu jeito
+
+A arquitetura do AlEx Grid permite publicar a plataforma em vários formatos,
+sem mudar o código — cada camada (painel, servidor, banco e IA) é independente
+e se conecta por configuração:
+
+| Forma | Para quem | Como é |
+|:---|:---|:---|
+| **Demonstração** | Conhecer antes de contratar | Site estático gratuito, dados fictícios: https://asizaguirre.github.io/alex-grid-demo/ |
+| **Produção leve** | Primeiros clientes, custo mínimo | Painel em CDN global + servidor e banco gerenciados + IA por API — **já em operação**: https://alex-grid.pages.dev |
+| **Produção dedicada** | Operação completa e dados próprios | Servidor exclusivo com IA local, busca inteligente e automações, publicado com a identidade visual do seu comércio |
+
+O mesmo sistema cresce com o seu negócio: começa leve, migra para dedicado
+quando o volume pedir — mesmas telas, mesmos dados, só muda a infraestrutura.
+As assinaturas das plataformas de delivery continuam sendo suas; o AlEx Grid
+conecta suas contas e unifica tudo num painel só.
