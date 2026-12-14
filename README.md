@@ -162,3 +162,5 @@ O mesmo sistema cresce com o seu negócio: começa leve, migra para dedicado
 quando o volume pedir — mesmas telas, mesmos dados, só muda a infraestrutura.
 As assinaturas das plataformas de delivery continuam sendo suas; o AlEx Grid
 conecta suas contas e unifica tudo num painel só.
+
+**Modelo de arquitetura em produção:** [`ARQUITETURA_PRODUCAO.md`](./ARQUITETURA_PRODUCAO.md) — diagrama de como o sistema está publicado e operando hoje: painel e cardápio público na borda, API multi-tenant, banco com RAG, IA online, agentes e a aplicação central que conecta as plataformas de delivery com autorização do lojista.
